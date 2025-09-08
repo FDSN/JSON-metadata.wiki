@@ -18,7 +18,7 @@ Some points to take into account for the meeting
 
 * Open coordination of the discussion and prototypes should be tracked in a repository under the FDSN’s GitHub organization
 
-* Do not attempt to create a metadata standard extending to (sub) fields that require significantly different information, e.g. DAS.  The primary objective is a functional replacement of StationXML with some extensions for the use cases of StationXML.++
+* Do not attempt to create a metadata standard extending to (sub) fields that require significantly different information, e.g. DAS.  The primary objective is a functional replacement of StationXML with some extensions for the use cases of StationXML.
 
 We will set up the next meeting in around 4 weeks at the same time (a doodle will be sent to choose a day).
 
