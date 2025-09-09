@@ -1,6 +1,7 @@
-# Strawmen
 
 Some examples of various styles of JSON to consider and provoke discussion.
+
+Code to generate these is in the [strawmen](https://github.com/FDSN/JSON-metadata/tree/main/strawmen) folder in the repo.
 
 ## Most basic, direct xml to json
 
