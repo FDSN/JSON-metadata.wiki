@@ -30,3 +30,5 @@ A syntax would need to be created, maybe something like:
 ```
 FDSN:XD1994_GOMA@1994-06-02T00:00
 ```
+
+**MB**: I am not 100% sure that [fdsn:sourceids will do](https://github.com/FDSN/JSON-metadata/issues/1#issuecomment-3272192641) !
