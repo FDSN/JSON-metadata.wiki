@@ -10,3 +10,5 @@ Some examples:
 * `<Station> <TerminationDate> `
 * `<Station> <SelectedNumberChannels>`
 * `<Channel> <Type>`
+
+**MB**: I hope we can find a way not to re-spec the JSON format, but to derive from stationxml and import all its deprecations. I am much more in favor to cleanup things inplace than to generate new specs to correct old-not-so-good-decisions!!
