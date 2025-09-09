@@ -32,3 +32,5 @@ FDSN:XD1994_GOMA@1994-06-02T00:00
 ```
 
 **MB**: I am not 100% sure that [fdsn:sourceids will do](https://github.com/FDSN/JSON-metadata/issues/1#issuecomment-3272192641) !
+
+**PC**: Good point, both epochs and versioning may need to be part of any global ID. There is a long debate about using natural keys in databases, and this is a similar problem.
