@@ -299,6 +299,7 @@ Pros:
 * New types easily added
 * Clearly separates data from metadata
 * meta can be at sublevels (net, sta, chan, resp)
+* type is not inside the data object
 * separate id from sourceid, allow start date and publication version?
  
 Cons:
