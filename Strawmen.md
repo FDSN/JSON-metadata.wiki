@@ -389,3 +389,90 @@ Cons:
   ]
 }
 ```
+
+## Flat, use [JSON-LD](https://json-ld.org/)
+
+```
+{
+  "@context": {
+    "name": "http://fdsn.org"
+  },
+  "meta": {
+    "source": "IRIS-DMC",
+    "sender": "IRIS-DMC",
+    "module": "IRIS WEB SERVICE: fdsnws-station | version: 1.1.52",
+    "moduleUri": "https://service.iris.edu/fdsnws/station/1/query?net=CO,XD&station=GOMA,BIRD&level=station&format=xml&includecomments=true&nodata=404",
+    "created": "2025-09-09T15:36:31.7855"
+  },
+  "data": [
+    {
+      "@type": "network",
+      "@id": "FDSN:CO@1987-01-01T00:00:00.0000/3",
+      "data": {
+        "sourceid": "FDSN:CO",
+        "restrictedStatus": "open",
+        "startDate": "1987-01-01T00:00:00.0000",
+        "description": "South Carolina Seismic Network (SCSN)",
+        "identifier": {
+          "type": "DOI",
+          "id": "10.7914/SN/CO"
+        }
+      },
+      "meta": {
+        "pubVersion": "3",
+        "otherNS": "stuff here",
+        "totalNumberStations": "19",
+        "selectedNumberStations": "1"
+      }
+    },
+    {
+      "@type": "station",
+      "@id": "FDSN:CO_BIRD@2010-08-25T00:00:00.0000/4",
+      "data": {
+        "sourceid": "FDSN:CO_BIRD",
+        "startDate": "2010-08-25T00:00:00.0000",
+        "placeholder": "much omitted"
+      },
+      "meta": {
+        "pubVersion": "4",
+        "otherNS": "other stuff for station too"
+      }
+    },
+    {
+      "@type": "network",
+      "@id": "FDSN:XD1994@1994-01-01T00:00:00.0000/3",
+      "data": {
+        "sourceid": "FDSN:XD1994",
+        "endDate": "1995-12-31T23:59:59.9999",
+        "restrictedStatus": "open",
+        "startDate": "1994-01-01T00:00:00.0000",
+        "description": "Seismic investigations of the Lithospheric Structure of the Tanzanian Craton (Tanzania)",
+        "identifier": {
+          "type": "DOI",
+          "id": "10.7914/SN/XD_1994"
+        }
+      },
+      "meta": {
+        "pubVersion": "3",
+        "otherNS": "stuff here",
+        "totalNumberStations": "21",
+        "selectedNumberStations": "1"
+      }
+    },
+    {
+      "@type": "station",
+      "@id": "FDSN:XD1994_GOMA@1994-06-02T00:00:00.0000/4",
+      "data": {
+        "sourceid": "FDSN:XD1994_GOMA",
+        "startDate": "1994-06-02T00:00:00.0000",
+        "placeholder": "much omitted",
+        "endDate": "1995-06-03T00:00:00.0000"
+      },
+      "meta": {
+        "pubVersion": "4",
+        "otherNS": "other stuff for station too"
+      }
+    }
+  ]
+}
+```
