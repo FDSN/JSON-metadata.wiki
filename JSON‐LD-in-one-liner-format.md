@@ -23,7 +23,7 @@ This could be a simplified example copied from Philip's [Strawmen](Strawmen#flat
 ```
 {
   "@context": {
-    "name": "https://schema.org"
+    "name": "https://fdsn.org"
   },
   "meta": {
     "source": "IRIS-DMC",
@@ -34,6 +34,9 @@ This could be a simplified example copied from Philip's [Strawmen](Strawmen#flat
   }
 }
 {
+  "@context": {
+    "name": "https://schema.org"
+  },
   "@type": "network",
   "@id": "FDSN:CO@1987-01-01T00:00:00.0000/3",
   "data": {
@@ -59,6 +62,9 @@ This could be a simplified example copied from Philip's [Strawmen](Strawmen#flat
   }
 }
 {
+  "@context": {
+    "name": "https://schema.org"
+  },
   "@type": "station",
   "@id": "FDSN:CO_BIRD@2010-08-25T00:00:00.0000/4",
   "data": {
@@ -71,6 +77,9 @@ This could be a simplified example copied from Philip's [Strawmen](Strawmen#flat
   }
 }
 {
+  "@context": {
+    "name": "https://schema.org"
+  },
   "@type": "network",
   "@id": "FDSN:XD1994@1994-01-01T00:00:00.0000/3",
   "data": {
@@ -91,6 +100,9 @@ This could be a simplified example copied from Philip's [Strawmen](Strawmen#flat
   }
 }
 {
+  "@context": {
+    "name": "https://schema.org"
+  },
   "@type": "station",
   "@id": "FDSN:XD1994_GOMA@1994-06-02T00:00:00.0000/4",
   "data": {
