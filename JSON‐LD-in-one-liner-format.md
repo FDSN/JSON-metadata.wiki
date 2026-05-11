@@ -48,7 +48,7 @@ This could be a simplified example copied from Philip's [Strawmen](Strawmen#flat
       "type": "DOI",
       "id": "10.7914/SN/CO"
     },
-    "hasPart": [
+    "stations": [
       {
         "@id": "FDSN:CO_BIRD@2010-08-25T00:00:00.0000/4"
       }
@@ -92,7 +92,7 @@ This could be a simplified example copied from Philip's [Strawmen](Strawmen#flat
       "type": "DOI",
       "id": "10.7914/SN/XD_1994"
     },
-    "hasPart": [
+    "stations": [
       {
         "@id": "FDSN:XD1994_GOMA@1994-06-02T00:00:00.0000/4"
       }
